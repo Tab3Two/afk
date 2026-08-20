@@ -1,12 +1,11 @@
 {
-	"private": true,
-	"type": "module",
-	"name": "aterbot",
-	"version": "0.0.0",
-	"scripts": {
-		"start": "tsx ./src/index.js",
-		"dev": "node --inspect --loader tsx ./src/index.js"
-	},
+  "name": "aterbot",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
 	"dependencies": {
 		"mineflayer": "^4.37.1",
 		"tsx": "^4.7.1"
